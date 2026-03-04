@@ -1,11 +1,12 @@
 <?php
-  include __DIR__ . "/ShoeRepositoryInterface.php";
+  require_once __DIR__ . "/ShoeRepositoryInterface.php";
+  require_once __DIR__ . "/../../config/database.php";
 
   class ShoeRepository implements ShoeRepositoryInterface {
     private mysqli $conn;
 
     public function __construct() {
-      include __DIR__ . "/../../config/database.php";
+      global $conn;
       $this->conn = $conn;
     }
 

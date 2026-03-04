@@ -1,6 +1,6 @@
 <?php
-  include __DIR__ . "/../dto/CreateShoeDTO.php";
-  include __DIR__ . "/../../repository/shoe/ShoeRepository.php";
+  require_once __DIR__ . "/../dto/CreateShoeDTO.php";
+  require_once __DIR__ . "/../../repository/shoe/ShoeRepository.php";
 
   $brand    = trim($_POST["brand"] ?? "");
   $model    = trim($_POST["model"] ?? "");
